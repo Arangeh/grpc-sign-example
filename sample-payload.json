@@ -1,0 +1,13 @@
+{
+  "messageId": "msg-12345",
+  "sender": "+1234567890",
+  "recipient": "+0987654321",
+  "content": "Hello! This is a test SMS message from the Signer Service.",
+  "timestamp": 1699564800000,
+  "priority": "NORMAL",
+  "metadata": {
+    "campaignId": "campaign-001",
+    "userId": "user-123",
+    "batchId": "batch-456"
+  }
+}
