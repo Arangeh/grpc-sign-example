@@ -278,6 +278,10 @@ logging:
 - In production, use secure key management (HSM, KMS, etc.)
 - Keys included in this project are for **development/testing only**
 
+## Related Projects
+
+- [grpc-verify-example](https://github.com/Arangeh/grpc-verify-example) - The companion Verifier Service that verifies signatures from this Signer Service
+
 ## License
 
 This is a sample project for educational purposes.
